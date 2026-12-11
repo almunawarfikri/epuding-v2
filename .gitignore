@@ -1,0 +1,6 @@
+# Repo publik ini HANYA memuat userscript ter-obfuscate + README.
+# Semua hal lain (sumber asli, data pasien, tooling) TIDAK di-push.
+/*
+!.gitignore
+!README.md
+!epuding-v2-casemix-workspace.user.js
